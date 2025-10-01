@@ -1,0 +1,29 @@
+1.) výčet hodnot -> proměnné
+    string
+    decimalVal = 0
+
+2.) kontrola chyb
+
+    a.) prázdný vstup?
+        1.) praádzné číslo
+        2.) prázdná vstupní soustava
+        3.) prázdná výstupní soustava
+    b.) je soustava v rozmezí 2-36?
+        1.) není v rozmezí 2-36
+    c.) patří číslo do soustavy?
+        1.) číslo není v zadané soustavě
+
+3.) převod na 10. soustavu
+
+    a.) vzít 1 číslici a zjistit index ve stringu
+    b.) výpočet číslice*soustava^exponent podle pozice v číslu
+    c.) decimalVal
+    opakovat dokud nedojdou číslice
+    d.) log (decimalVal)
+
+4.) převod z 10. soustavy
+
+    a.) vydělit číslo decimalVal soustavou
+    b.) zapamtovat zbytek -> zapsat do výsledku
+    c.) zapamtovat vydělené číslo -> přepsat hodnotu decimalVal
+    d.) opakovat do doby dokud nezbyde 0
